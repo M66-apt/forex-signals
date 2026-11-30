@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-11-23T12:05:51.868169",
+  "trained_at": "2026-11-30T13:16:43.369500",
   "feature_columns": [
     "rsi14",
     "stoch_k",
@@ -31,95 +31,95 @@
     "GBP/AUD",
     "CHF/JPY"
   ],
-  "n_train": 138712,
-  "n_test": 34678,
-  "test_accuracy": 0.5576,
-  "test_baseline_accuracy": 0.5119,
-  "test_roc_auc": 0.5844,
+  "n_train": 146274,
+  "n_test": 36582,
+  "test_accuracy": 0.554,
+  "test_baseline_accuracy": 0.5145,
+  "test_roc_auc": 0.5814,
   "data_range": {
     "EUR/USD": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "GBP/USD": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "USD/JPY": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "USD/CHF": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "AUD/USD": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "USD/CAD": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "NZD/USD": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "EUR/GBP": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "EUR/JPY": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "GBP/JPY": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "AUD/JPY": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "EUR/AUD": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:00:00",
+      "n_candles_cached": 13084,
+      "n_usable_rows": 13061
     },
     "GBP/AUD": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:15:00",
+      "n_candles_cached": 13085,
+      "n_usable_rows": 13062
     },
     "CHF/JPY": {
       "from": "2026-07-17T16:15:00",
-      "to": "2026-11-23T23:00:00",
-      "n_candles_cached": 12408,
-      "n_usable_rows": 12385
+      "to": "2026-12-01T00:15:00",
+      "n_candles_cached": 13085,
+      "n_usable_rows": 13062
     }
   }
 }
